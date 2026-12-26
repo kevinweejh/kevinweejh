@@ -55,7 +55,7 @@ Frontend dev making a deliberate move into *application security*
         <img src="https://static.wikia.nocookie.net/jpop/images/e/e9/Conton_Candy.jpg/revision/latest/scale-to-width-down/1000?cb=20210725190649" alt="Conton Candy Image" width="200"/>
     </p>
     <h2 align="center">Artist: <a href="https://lit.link/en/contoncandy" target="_blank" rel="noopener noreferrer">Conton Candy</a></h2>
-    <h3 align="center">Song: リップシンク</h3>
+    <h3 align="center">Song: ロングスカートは靡いて</h3>
     <hr>
     <details>
     <summary align="center">Tell Me More</summary>
@@ -66,9 +66,9 @@ Frontend dev making a deliberate move into *application security*
     </p>
     <h3 align="center">Listen to the Song</h3>
     <p align="center">
-        <a href="https://www.youtube.com/watch?v=3SFVqbCLxB8" target="_blank" rel="noopener noreferrer">YouTube</a> | 
-        <a href="https://open.spotify.com/track/1kyp3dQGHftpJRpRAoY94z?si=f2bb6d90cbd54f40" target="_blank" rel="noopener noreferrer">Spotify</a> | 
-        <a href="https://music.apple.com/jp/album/%E3%83%AA%E3%83%83%E3%83%97%E3%82%B7%E3%83%B3%E3%82%AF/1704849999?i=1704850207" target="_blank" rel="noopener noreferrer">Apple Music</a> 
+        <a href="https://www.youtube.com/watch?v=xF4TPhya8n8" target="_blank" rel="noopener noreferrer">YouTube</a> | 
+        <a href="https://open.spotify.com/track/3JuyjD9fWqbkUWv19uBZyP?si=50865a7310424aa9" target="_blank" rel="noopener noreferrer">Spotify</a> | 
+        <a href="https://music.apple.com/jp/album/%E3%83%AD%E3%83%B3%E3%82%B0%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%88%E3%81%AF%E9%9D%A1%E3%81%84%E3%81%A6/1588904611?i=1588904921" target="_blank" rel="noopener noreferrer">Apple Music</a> 
     </p>
     <h3 align="center">Follow Conton Candy</h3>
     <p align="center">
